@@ -203,7 +203,7 @@ msgstr "登录成功"
 #: lib/teslamate_web/live/car_live/summary.ex:142
 #, elixir-autogen, elixir-format
 msgid "Car is unlocked"
-msgstr "已锁车"
+msgstr "车辆未锁定"
 
 #: lib/teslamate_web/live/geofence_live/index.html.heex:14
 #, elixir-autogen, elixir-format
@@ -225,7 +225,7 @@ msgstr "哨兵模式已启用"
 #: lib/teslamate_web/live/car_live/summary.html.heex:81
 #, elixir-autogen, elixir-format
 msgid "Driver present"
-msgstr "当前驾驶员"
+msgstr "驾驶员在车内"
 
 #: lib/teslamate_web/live/car_live/summary.html.heex:459
 #, elixir-autogen, elixir-format
@@ -245,7 +245,7 @@ msgstr "当前剩余里程 (预估)"
 #: lib/teslamate_web/live/car_live/summary.html.heex:225
 #, elixir-autogen, elixir-format
 msgid "for"
-msgstr ""
+msgstr "持续"
 
 #: lib/teslamate_web/live/settings_live/index.html.heex:99
 #, elixir-autogen, elixir-format
@@ -618,9 +618,9 @@ msgid "No encryption key provided"
 msgstr "没有提供密钥"
 
 #: lib/teslamate_web/templates/layout/root.html.heex:153
-#, elixir-autogen, elixir-format, fuzzy
+#, elixir-autogen, elixir-format
 msgid "For more information, see the updated installation guides on %{link}"
-msgstr "获取更多信息,可查看更新安装指引:%{link}"
+msgstr "获取更多信息，请查看 %{link} 上的最新安装指南"
 
 #: lib/teslamate_web/templates/layout/root.html.heex:146
 #, elixir-autogen, elixir-format
@@ -628,9 +628,9 @@ msgid "The automatically generated encryption key used for the current session c
 msgstr "当前会话自动生成的密钥可在<strong>应用程序日志</strong>中找到"
 
 #: lib/teslamate_web/templates/layout/root.html.heex:139
-#, elixir-autogen, elixir-format, fuzzy
+#, elixir-autogen, elixir-format
 msgid "To ensure that your <strong>Tesla API tokens are stored securely</strong>, an encryption key must be provided to TeslaMate via the <code>ENCRYPTION_KEY</code> environment variable. Otherwise, a <strong>login will be required after every restart</strong>."
-msgstr "为确保你的<strong>Tesla API令牌安全存储</strong>,密钥必须通过<code>ENCRYPTION_KEY</code>环境变量提供给Teslamate.否则每次重启都会被要求登录."
+msgstr "为确保您的 <strong>Tesla API 令牌安全存储</strong>，必须通过 <code>ENCRYPTION_KEY</code> 环境变量向 TeslaMate 提供加密密钥。否则，<strong>每次重启后都需要重新登录</strong>。"
 
 #: lib/teslamate_web/live/settings_live/index.html.heex:284
 #, elixir-autogen, elixir-format
@@ -653,9 +653,9 @@ msgid "Expected Finish Time"
 msgstr "预计完成时间"
 
 #: lib/teslamate_web/live/signin_live/index.html.heex:59
-#, elixir-autogen, elixir-format, fuzzy
+#, elixir-autogen, elixir-format
 msgid "You are using the API key (%{token}) provided by %{url}. It will allow your TeslaMate to access the official Tesla Fleet API and Tesla Telemetry streaming."
-msgstr "正在使用由 %{url} 提供的API key (%{token})。他将允许TeslaMate通过特斯拉官方车队API和Telemetry数据流访问你的车辆。"
+msgstr "您正在使用由 %{url} 提供的 API 密钥 (%{token})。这将允许 TeslaMate 通过特斯拉官方车队 API 和 Telemetry 数据流访问您的车辆。"
 
 #: lib/teslamate_web/live/settings_live/index.html.heex:29
 #, elixir-autogen, elixir-format
@@ -673,11 +673,11 @@ msgid "LFP Battery"
 msgstr "磷酸铁锂电池"
 
 #: lib/teslamate_web/live/car_live/summary.html.heex:130
-#, elixir-autogen, elixir-format, fuzzy
+#, elixir-autogen, elixir-format
 msgid "Sentry Mode recording"
 msgstr "哨兵模式录制中"
 
 #: lib/teslamate_web/live/car_live/summary.html.heex:99
-#, elixir-autogen, elixir-format, fuzzy
+#, elixir-autogen, elixir-format
 msgid "View car location on Google Maps"
-msgstr ""
+msgstr "在地图上查看车辆位置"
